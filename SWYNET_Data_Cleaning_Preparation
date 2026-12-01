@@ -1,48 +1,80 @@
-# SWYNEX – Data Cleaning and Preparation
+# Task 1: Data Cleaning and Preparation
 
 ## Project Overview
-This project focuses on cleaning and preparing the UCI Online Retail dataset for further analysis as part of the SWYNEX Technologies Data Analyst Internship.
 
-The dataset contains transactions from a UK-based online retailer between December 2010 and December 2011.
+This project focuses on cleaning and preparing the UCI Online Retail dataset using Microsoft Excel as part of the SWYNEX Technologies Data Analyst Internship.
 
-## Dataset Source
-UCI Machine Learning Repository: Online Retail Dataset
+The objective was to inspect the dataset, identify data quality issues, make appropriate cleaning decisions, and prepare the data for subsequent analysis.
 
-https://archive.ics.uci.edu/dataset/352/online+retail
+## Dataset Description
+
+The dataset used is the UCI Online Retail dataset.
+
+It contains transactional records from a UK-based online retail business between 1 December 2010 and 9 December 2011.
+
+**Dataset source:** [UCI Machine Learning Repository – Online Retail](https://archive.ics.uci.edu/dataset/352/online+retail)
+
+**Original dataset size:** 541,909 rows
+
+**Columns:** 8
+
+- InvoiceNo
+- StockCode
+- Description
+- Quantity
+- InvoiceDate
+- UnitPrice
+- CustomerID
+- Country
 
 ## Tools Used
+
 - Microsoft Excel
 
-## Data Cleaning Activities
+## Data Cleaning and Preparation Process
 
-The following data-quality issues were investigated:
+The following data quality checks and cleaning activities were performed:
 
-1. **Duplicate Records:** Identified and removed exact duplicate records using all columns.
-2. **Missing Values:** Investigated missing CustomerID and Description values. Retained records where other transaction information remained useful.
-3. **Inconsistent Descriptions:** Investigated unusual characters in product descriptions and corrected identifiable formatting issues.
-4. **Negative Quantities:** Investigated negative quantities and retained potentially valid cancellation and adjustment records.
-5. **Negative Unit Prices:** Investigated negative prices and retained identifiable accounting adjustment records.
-6. **Zero Unit Prices:** Investigated zero-price transactions and retained records pending further verification.
-7. **Data Types:** Checked the dataset's column data types and formatting.
+### 1. Duplicate Records
+- Identified duplicate records across all eight columns.
+- Removed 5,268 exact duplicate rows.
+- Remaining records: 536,641.
 
-## Dataset Summary
+### 2. Missing Values
+- Identified missing values in the CustomerID and Description columns.
+- Retained records with missing CustomerID or Description where the remaining transaction information was available.
+- Left missing values blank rather than inserting assumed or fabricated values.
 
-- Original records: 541,909
-- Records after duplicate removal: 536,641
-- Exact duplicate records removed: 5,268
+### 3. Inconsistent and Unusual Descriptions
+- Reviewed unusual product descriptions and formatting inconsistencies.
+- Avoided changing ambiguous descriptions without sufficient evidence of the intended correction.
+
+### 4. Unusual Numerical Values
+- Investigated negative Quantity values and retained records that could represent returns, cancellations, or other adjustments.
+- Retained negative UnitPrice records associated with descriptions such as "Adjust bad debt".
+- Identified zero UnitPrice records and retained them pending further investigation rather than assuming they were errors.
 
 ## Cleaning Decisions
 
-Cleaning decisions were made to preserve potentially valid transactional information rather than automatically deleting unusual values.
+The cleaning process prioritised data integrity. Values were not automatically deleted or modified simply because they appeared unusual.
 
-Records with missing or unusual values were assessed based on the available information.
+Potentially meaningful transactions were preserved, and uncertain records were not altered without sufficient evidence.
 
-## Deliverables
+## Project Files
 
-- Original dataset
-- Cleaned dataset
-- Cleaning documentation
+The original and cleaned datasets are stored in a single Excel workbook with separate worksheets:
 
-## Conclusion
+- **Raw_Data:** Original dataset.
+- **Cleaned_Data:** Dataset after the cleaning activities.
 
-This project provided practical experience in identifying data-quality issues, applying appropriate cleaning techniques and preparing transactional data for subsequent analysis.
+**[Access the Excel Workbook on Google Drive](https://docs.google.com/spreadsheets/d/1MQDQHjouTb0dBipSRWwnyCDMxBlr-8KA/edit?usp=sharing&ouid=108169560000269752801&rtpof=true&sd=true)**
+
+The workbook is hosted on Google Drive because of its file size.
+
+## Outcome
+
+The dataset was inspected and cleaned using Microsoft Excel. Exact duplicate records were removed, missing values and unusual records were investigated, and potentially valid transactions were preserved for further analysis.
+
+## Internship
+
+Completed as part of Task 1 of the SWYNEX Technologies Data Analyst Internship.
