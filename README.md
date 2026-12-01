@@ -13,7 +13,7 @@ The internship provides practical experience in working with datasets, solving a
 - Tool: Microsoft Excel
 - Focus: Identifying duplicates, investigating missing values, reviewing inconsistent descriptions, and examining unusual numerical values.
 
-[View Task 1 Project](SWYNET_Data_Cleaning_Preparation)
+[View Task 1 Project](SWYNET_Data_Cleaning_Preparation/README.md)
 
 ### Task 2: Exploratory Data Analysis
 *To be completed.*
