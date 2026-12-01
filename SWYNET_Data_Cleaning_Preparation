@@ -1,1 +1,48 @@
+# SWYNEX – Data Cleaning and Preparation
 
+## Project Overview
+This project focuses on cleaning and preparing the UCI Online Retail dataset for further analysis as part of the SWYNEX Technologies Data Analyst Internship.
+
+The dataset contains transactions from a UK-based online retailer between December 2010 and December 2011.
+
+## Dataset Source
+UCI Machine Learning Repository: Online Retail Dataset
+
+https://archive.ics.uci.edu/dataset/352/online+retail
+
+## Tools Used
+- Microsoft Excel
+
+## Data Cleaning Activities
+
+The following data-quality issues were investigated:
+
+1. **Duplicate Records:** Identified and removed exact duplicate records using all columns.
+2. **Missing Values:** Investigated missing CustomerID and Description values. Retained records where other transaction information remained useful.
+3. **Inconsistent Descriptions:** Investigated unusual characters in product descriptions and corrected identifiable formatting issues.
+4. **Negative Quantities:** Investigated negative quantities and retained potentially valid cancellation and adjustment records.
+5. **Negative Unit Prices:** Investigated negative prices and retained identifiable accounting adjustment records.
+6. **Zero Unit Prices:** Investigated zero-price transactions and retained records pending further verification.
+7. **Data Types:** Checked the dataset's column data types and formatting.
+
+## Dataset Summary
+
+- Original records: 541,909
+- Records after duplicate removal: 536,641
+- Exact duplicate records removed: 5,268
+
+## Cleaning Decisions
+
+Cleaning decisions were made to preserve potentially valid transactional information rather than automatically deleting unusual values.
+
+Records with missing or unusual values were assessed based on the available information.
+
+## Deliverables
+
+- Original dataset
+- Cleaned dataset
+- Cleaning documentation
+
+## Conclusion
+
+This project provided practical experience in identifying data-quality issues, applying appropriate cleaning techniques and preparing transactional data for subsequent analysis.
